@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Plan your visit to ASH Paws Cat Cafe in Fukuoka, Japan.">
+    <title>Visit Us | ASH Paws Cat Cafe</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>ASH Paws Cat Cafe</h1>
+        <p>A cozy place for cats, coffee, and comfort.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="visit.html" aria-current="page">Visit Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Visit Our Cafe</h2>
+            <p>
+                We are excited to welcome you to ASH Paws Cat Cafe
+                in Fukuoka, Japan!
+            </p>
+
+            <h3>Location</h3>
+            <p>Fukuoka, Japan</p>
+
+            <h3>Hours</h3>
+            <p>Monday–Friday: 11:00 AM – 7:00 PM</p>
+            <p>Saturday–Sunday: 10:00 AM – 8:00 PM</p>
+        </section>
+
+        <section>
+            <h2>Cafe Rules</h2>
+            <ul>
+                <li>Please be gentle and respectful toward our cats.</li>
+                <li>Do not pick up the cats.</li>
+                <li>Allow cats to approach you on their own.</li>
+                <li>Please supervise children during your visit.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Plan Your Visit</h2>
+            <p>
+                We would love to welcome you to ASH Paws Cat Cafe!
+                Fill out the form below to tell us about your planned visit.
+            </p>
+
+            <form action="#submitted" method="get">
+                <p>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="contact">Email Address or Phone Number:</label>
+                    <input type="text" id="contact" name="contact"
+                           placeholder="Enter your email or phone number"
+                           required>
+                </p>
+
+                <p>
+                    <label for="date">Preferred Visit Date:</label>
+                    <input type="date" id="date" name="date" required>
+                </p>
+
+                <p>
+                    <label for="time">Preferred Visit Time:</label>
+                    <input type="time" id="time" name="time" required>
+                </p>
+
+                <p>
+                    <label for="guests">Number of Guests:</label>
+                    <input type="number" id="guests" name="guests"
+                           min="1" max="10" value="1" required>
+                </p>
+
+                <p>
+                    <label for="message">Additional Questions or Requests (Optional):</label>
+                    <textarea id="message" name="message"
+                              rows="5"
+                              placeholder="Let us know if you have any questions or special requests."></textarea>
+                </p>
+
+                <button type="submit">Submit Visit Request</button>
+            </form>
+
+            <div id="submitted" class="thank-you-message" role="status">
+                <h3>Thank You!</h3>
+                <p>
+                    Thank you for your visit request!
+                    We'll get back to you shortly to confirm your visit.
+                </p>
+                <a href="visit.html">Close</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ASH Paws Cat Cafe</p>
+    </footer>
+</body>
+</html>
