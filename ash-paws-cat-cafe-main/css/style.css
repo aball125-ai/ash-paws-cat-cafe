@@ -296,25 +296,3 @@ form label:has(input[type="radio"]) {
     display: inline-block;
     margin-right: 18px;
 }
-
-.contact-entry {
-    display: none;
-    margin-top: 18px;
-}
-
-#contact-email:checked ~ .email-entry {
-    display: block;
-}
-
-#contact-phone:checked ~ .phone-entry {
-    display: block;
-}
-
-.contact-entry label {
-    display: block;
-    margin-bottom: 8px;
-}
-
-.contact-entry input {
-    width: 100%;
-}
