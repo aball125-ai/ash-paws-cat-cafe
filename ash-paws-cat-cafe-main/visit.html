@@ -60,12 +60,21 @@
                     <label for="name">Full Name:</label>
                     <input type="text" id="name" name="name" required>
                 </p>
+            
+                <p><strong>Preferred Contact Method:</strong></p>
 
                 <p>
-                    <label for="contact">Email Address or Phone Number:</label>
-                    <input type="text" id="contact" name="contact"
-                           placeholder="Enter your email or phone number"
-                           required>
+                    <label>
+                        <input type="radio" id="contact-email" name="contact-method"
+                            value="email" required>
+                        Email
+                    </label>
+
+                    <label>
+                        <input type="radio" id="contact-phone" name="contact-method"
+                            value="phone">
+                        Phone Number
+                    </label>
                 </p>
 
                 <p>
