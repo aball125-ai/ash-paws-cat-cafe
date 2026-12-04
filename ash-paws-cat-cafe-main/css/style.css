@@ -203,3 +203,118 @@ form label:has(input[type="radio"]) {
     align-items: center;
     margin-right: 20px;
 }
+.cat-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin-top: 25px;
+}
+.cat-gallery figure {
+    min-width: 0;
+    margin: 0;
+    background-color: var(--light-pink);
+    border-radius: 12px;
+    overflow: hidden;
+}
+.cat-gallery img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.cat-gallery figcaption {
+    padding: 12px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+@media (max-width: 700px) {
+    .cat-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .cat-gallery img {
+        height: auto;
+        max-height: 300px;
+    }
+}
+.cat-logo {
+    position: relative;
+    width: fit-content;
+    margin: 25px auto;
+    z-index: 1;
+}
+.cat-logo::before {
+    content: "";
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    background-color: var(--lavender);
+    border-radius: 50%;
+    top: 8px;
+    left: 18px;
+    z-index: -1;
+}
+.cat-logo svg {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.25s ease;
+}
+.cat-logo:hover svg {
+    transform: translateY(-5px);
+}
+@media (prefers-reduced-motion: reduce) {
+    .cat-logo svg {
+        transition: none;
+    }
+
+    .cat-logo:hover svg {
+        transform: none;
+    }
+}
+.contact-method {
+    border: 1px solid var(--dark-pink);
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.contact-method legend {
+    padding: 0 8px;
+    font-weight: bold;
+}
+
+.contact-method input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.contact-method label {
+    display: inline-block;
+    margin-right: 18px;
+}
+
+.contact-entry {
+    display: none;
+    margin-top: 18px;
+}
+
+#contact-email:checked ~ .email-entry {
+    display: block;
+}
+
+#contact-phone:checked ~ .phone-entry {
+    display: block;
+}
+
+.contact-entry label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.contact-entry input {
+    width: 100%;
+}
